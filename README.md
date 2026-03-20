@@ -1,4 +1,4 @@
-# 👋 Salut, moi c’est Marcel !
+# Introduction pour des projets !
 
 🎧 Développeur front-end débutant passionné par :
 - La création de produits pour la musique
