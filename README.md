@@ -1,61 +1,57 @@
-# Introduction pour des projets !
+# 👋 Hi, I'm MarcelTEXTA
 
-🎧 Développeur front-end débutant passionné par :
-- La création de produits pour la musique
-- Les technologies modernes
-- Les services respectueux de la vie privée
+## 🚀 About Me
 
----
+I'm a student and a beginner front-end developer passionate about building modern, clean, and functional user interfaces.  
+I enjoy learning how things work under the hood and turning ideas into real digital projects.
 
-## 🚀 À propos de moi
-
-Je développe des interfaces web modernes, accessibles et centrées sur l’utilisateur.  
-J’aime construire des outils utiles pour les créateurs, notamment dans le domaine musical et créatif.
+Currently, I'm focused on improving my skills in web development and exploring software engineering concepts step by step.
 
 ---
 
-## 🛠️ Technologies que j’utilise
+## 💻 Tech Stack
 
 - 🌐 HTML / CSS / JavaScript
-- ⚛️ electron
-- 🎨 UI/UX design responsive
-- 💻 C# avec WPF
+- ⚛️ React (learning / improving)
+- 🎨 UI/UX fundamentals
+- 🧠 Currently exploring backend basics and software architecture
 
 ---
 
-## 🎵 Projets & centres d’intérêt
+## 📚 What I'm Working On
 
-- Éditeurs musicaux
-- Outils pour créateurs
-- Applications respectueuses de la vie privée
-- Interfaces modernes et élégantes pour le web
-
----
-
-## 🌱 En ce moment, j’apprends :
-
-- Le développement d’applications web complètes
-- L’optimisation des performances pour C#
-- Les bonnes pratiques du code propre
-- Développement d'un bot pour Discord avec discord.py
+- Building responsive websites and web apps
+- Creating UI systems with a modern design approach
+- Developing personal projects such as:
+  - Open source ecosystem (tools and interfaces for creative software)
+  - Experimental interfaces and interactive components
 
 ---
 
-## 📫 Me contacter
+## 🎯 Goals
 
-🔗 GitHub : [MarcelTEXTA](https://github.com/MarcelTEXTA)
-
-📧 Email :
-<spprttexta@gmail.com>
-
-💬 Discord :
-@marceltexta
-
+- Become a strong front-end developer
+- Learn full-stack development
+- Build complete applications from design to deployment
+- Improve code quality, architecture, and performance understanding
 
 ---
 
-<div align="center">
+## 🧩 Interests
 
-Codé avec 💙 pour un nouveau monde numérique
+- Web technologies
+- Interface design
+- Audio software and creative tools
+- Software architecture and system design
 
-</div>
+---
+
+## 📫 Contact
+
+- GitHub: (add your link here)
+- Portfolio: (add your link here)
+- Email: (optional)
+
+---
+
+⭐ Always learning, always building.
