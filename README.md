@@ -48,9 +48,9 @@ Currently, I'm focused on improving my skills in web development and exploring s
 
 ## 📫 Contact
 
-- GitHub: (add your link here)
-- Portfolio: (add your link here)
-- Email: (optional)
+- GitHub: https://github.com/MarcelTEXTA
+- Portfolio: (Non disponible pour le moment)
+- Email: spprttexta@gmail.com
 
 ---
 
